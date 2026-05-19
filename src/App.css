@@ -1,0 +1,259 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #334155;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.app-header p {
+  margin: 0.25rem 0 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  gap: 0;
+  min-height: 0;
+}
+
+.toolbar {
+  width: 200px;
+  flex-shrink: 0;
+  padding: 1rem;
+  background: #1e293b;
+  border-right: 1px solid #334155;
+  overflow-y: auto;
+}
+
+.toolbar h2 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+}
+
+.tool-group {
+  margin-bottom: 1.25rem;
+}
+
+.tool-group h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+}
+
+.tool-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.toolbar button {
+  padding: 0.45rem 0.65rem;
+  font-size: 0.85rem;
+  text-align: left;
+  background: #334155;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.toolbar button:hover:not(:disabled) {
+  background: #475569;
+}
+
+.toolbar button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.tool-actions {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #334155;
+}
+
+.btn-danger {
+  background: #7f1d1d !important;
+  border-color: #991b1b !important;
+}
+
+.btn-secondary {
+  margin-top: 0.35rem;
+}
+
+.workspace {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.canvas-wrapper {
+  padding: 1rem;
+  overflow: auto;
+  flex-shrink: 0;
+}
+
+.canvas-wrapper canvas {
+  border: 2px solid #475569;
+  border-radius: 4px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.selected-panel {
+  padding: 0.75rem 1rem;
+  background: #1e293b;
+  border-top: 1px solid #334155;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.selected-panel h3 {
+  margin: 0;
+  width: 100%;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.selected-panel .hint,
+.selected-panel .meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.selected-panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.selected-panel input[type="text"] {
+  padding: 0.35rem 0.5rem;
+  background: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  color: #e2e8f0;
+  min-width: 120px;
+}
+
+.selected-panel input[type="color"] {
+  width: 48px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.selected-panel input[type="range"] {
+  width: 140px;
+}
+
+.selected-panel .coords {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.json-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-top: 1px solid #334155;
+  background: #0f172a;
+}
+
+.json-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  flex-shrink: 0;
+}
+
+.json-header h3 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.json-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.json-actions button {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.8rem;
+  background: #334155;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.json-actions button:hover {
+  background: #475569;
+}
+
+.json-panel .error {
+  margin: 0 1rem;
+  color: #f87171;
+  font-size: 0.85rem;
+}
+
+.json-panel .success {
+  margin: 0 1rem;
+  color: #4ade80;
+  font-size: 0.85rem;
+}
+
+.json-preview {
+  flex: 1;
+  margin: 0;
+  padding: 1rem;
+  overflow: auto;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  background: #020617;
+  color: #a5f3fc;
+  border-top: 1px solid #1e293b;
+}
+
+a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: #8b9cb3;
+  border-top: 1px solid #2d3a4f;
+}

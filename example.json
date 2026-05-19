@@ -1,0 +1,42 @@
+{
+    "version": "1.0",
+    "canvas": { "width": 900, "height": 600 },
+    "elements": [
+      {
+        "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "type": "vehicle",
+        "subtype": "car",
+        "x": 320,
+        "y": 280,
+        "rotation": 15,
+        "width": 80,
+        "height": 40,
+        "label": "Coche",
+        "color": "#2563eb"
+      },
+      {
+        "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "type": "obstacle",
+        "subtype": "barrier",
+        "x": 450,
+        "y": 260,
+        "rotation": 0,
+        "width": 60,
+        "height": 20,
+        "label": "Barrera",
+        "color": "#dc2626"
+      },
+      {
+        "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "type": "reference",
+        "subtype": "sign",
+        "x": 180,
+        "y": 200,
+        "rotation": 0,
+        "width": 36,
+        "height": 36,
+        "label": "Señal",
+        "color": "#ca8a04"
+      }
+    ]
+  }
